@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EcoMart - Your go-to online store for sustainable and eco-friendly products. Shop green, live clean!">
+    <title>EcoMart | Sustainable Shopping</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+      .about-highlight {
+        background: #f0f8f0;
+        border-left: 4px solid #2E7D32;
+        padding: 20px;
+        margin: 20px 0;
+        border-radius: 8px;
+      }
+    </style>
+
+</head>
+<body>
+
+  
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-logo">
+            <a href="../index.html">
+            <img src="../Assets/images/Logo/nav-logo.png" alt="logo" class="brand-logo" />
+            </a>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a class="active" href="about.html">About</a></li>
+            <li><a href="research.html">Research</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <!-- Our Mission Section -->
+        <section class="section-header">
+            <h1>Our Mission</h1>
+            <!-- Inline CSS: About page mission text styling -->
+            <p style="max-width: 700px; margin: 0 auto; line-height: 1.8;" class="about-highlight">
+                EcoMart is a student-built e-commerce website that promotes sustainable lifestyle choices. Our goal is to make eco-friendly products easy to discover and understand, while sharing practical blog content about how technology influences daily life, business, and responsible shopping. We believe small, consistent swaps like reusables and low waste essentials can create long term impact.
+            </p>
+        </section>
+
+        <!-- Team Members Grid -->
+        <section class="team-grid" style="margin-top: 60px;">
+            <!-- Team Member 1 -->
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="../Assets/images/About Us Page/saugat.jpg" alt="saugat's photo" style="width:100%; height:100%; object-fit: cover;">
+                </div>
+                <h4>Saugat Devkota</h4>
+                <p class="team-title">Team Leader & Static Web Developer</p>
+                <p class="team-skills">Designed and developed EcoMart’s website layout, implemented consistent styling, and interactive UI features to enhance usability and navigation.</p>
+                <a href="member1.html" class="btn btn-accent" style="margin-top: 10px; padding: 8px 20px;">See
+                    Full Portfolio</a>
+            </div>
+
+            <!-- Team Member 2 -->
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="../Assets/images/About Us Page/sulav.png" alt="sulav's photo" style="width:100%; height:100%; object-fit: cover;">
+                </div>
+                <h4>Sulav Bhandari</h4>
+                <p class="team-title">UI/UX & Content Developer</p>
+                <p class="team-skills">Designed the About Us page's layout and created the Blog page structure and content sections; also prepared and presented a personal portfolio page showcasing about himself.</p>
+                <a href="member2.html" class="btn btn-accent" style="margin-top: 10px; padding: 8px 20px;">See
+                    Full Portfolio</a>
+            </div>
+
+            <!-- Team Member 3 -->
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="../Assets/images/About Us Page/prashan.jpeg" alt="Prashan's photo" style="width:100%; height:100%; object-fit: cover;">
+                </div>
+                <h4>Prashan Paudyal</h4>
+                <p class="team-title">Research & Documentation Lead</p>
+                <p class="team-skills">Built the Research page with website comparison table and design analysis; collected reference websites and completed a personal portfolio page for the project.</p>
+                <a href="member3.html" class="btn btn-accent" style="margin-top: 10px; padding: 8px 20px;">See
+                    Full Portfolio</a>
+            </div>
+
+            <!-- Team Member 4 -->
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="../Assets/images/About Us Page/rigden.jpg" alt="Rigden's photo" style="width:100%; height:100%; object-fit: cover;">
+                </div>
+                <h4>Rigden Bajracharya</h4>
+                <p class="team-title">Blog Content & Portfolio Contributor</p>
+                <p class="team-skills">Wrote and structured blog topic content (sustainability, technology impacts, and community stories) and created a personal portfolio page.</p>
+                <a href="member4.html" class="btn btn-accent" style="margin-top: 10px; padding: 8px 20px;">See
+                    Full Portfolio</a>
+            </div>
+        </section>
+
+        <!-- Feedback Form -->
+        <section class="form-container" style="margin-top: 80px;">
+            <h2 style="text-align: center; margin-bottom: 30px;">Form to share thoughts</h2>
+
+            <form id="feedbackForm" class="form">
+                <div class="form-group">
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Your Name..">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="Your Name..">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject:</label>
+                    <select id="subject" name="subject">
+                        <option value="">choose your subject of feedback</option>
+                        <option value="feedback">General Feedback</option>
+                        <option value="suggestion">Suggestion</option>
+                        <option value="complaint">Complaint</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="How can we improve?"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px;">Send Feedback</button>
+                <p id="feedbackStatus" style="margin-top: 15px; color: #2E7D32; font-weight: 600; text-align: center;"></p>
+            </form>
+        </section>
+    </main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3 class="footer-title">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="research.html">Research</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-brand">
+        <div class="brand-row">
+          <img src="../Assets/images/Logo/logo.png" alt="logo" class="brand-logo" />
+        </div>
+        <p class="brand-text">Leading the way in sustainable lifestyle choices since 2024.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-title">Contact</h3>
+        <ul class="footer-links">
+          <li><a href="mailto:info@ecomart.com">info@ecomart.com</a></li>
+          <li><a href="tel:+97714234837">+977-1-4234837</a></li>
+          <li>Kathmandu, Nepal</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <small>© 2026 EcoMart Group Project. Built for University Coursework.</small>
+    </div>
+  </div>
+</footer>
+<script src="../js/about.js"></script>
+</body>
+</html>

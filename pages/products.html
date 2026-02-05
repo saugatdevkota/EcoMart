@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EcoMart - Your go-to online store for sustainable and eco-friendly products. Shop green, live clean!">
+    <title>EcoMart | Sustainable Shopping</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EcoMart - Your go-to online store...">
+    <title>EcoMart | Sustainable Shopping</title>
+    <link rel="stylesheet" href="../css/style.css">
+    
+    <!--Internal CSS for Product page specific styling -->
+    <style>
+      .product-highlight {
+        padding: 8px 16px;
+        border-radius: 8px;
+        font-weight: 600;
+      }
+    </style>
+
+</head>
+
+</head>
+<body>
+
+  
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-logo">
+            <a href="../index.html">
+            <img src="../Assets/images/Logo/nav-logo.png" alt="logo" class="brand-logo" />
+            </a>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li>
+                <a class="active" href="products.html">
+                  Shop <span id="cartCount" style="background: #D87D4A; color: white; border-radius: 50%; padding: 2px 6px; font-size: 0.8rem;">0</span>
+                </a>
+            </li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="research.html">Research</a></li>
+        </ul>
+    </nav>
+    <main class="container">
+        <div class="section-header">
+        <!-- Inline CSS: one-off Product page heading style -->
+          <h1 style="color: #2E7D32; text-align: center; font-size: 2.5rem;" class="product-highlight">Our Sustainable Products</h1>
+
+      
+          <p style="text-align:center; margin: auto; max-width: 900px;">EcoMart brings together affordable, reusable alternatives for everyday life so you can reduce waste step by step. The products below are grouped by common daily use categories, making it easier to find simple swaps that build sustainable habits over time.
+         </p>
+        </div>
+
+    <section class="category-section">
+            <h3 id="Zero-Waste">Zero-Waste Home</h3>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../Assets/images/Product Page/bamboo-toothbrush.png" alt="Bamboo Toothbrush">
+                    </div>
+                    <h4>Bamboo Toothbrush</h4>
+
+                     <p class="product-desc">Plastic-free daily essential with a compostable bamboo handle.</p>
+
+                    <div class="price-row">
+                         <span class="old-price">Rs.850</span>
+                        <span class="new-price">Rs.720</span>
+                    </div>
+                    <button class="btn btn-primary" onclick="addToCart('Bamboo Toothbrush')">Add to Cart</button>
+                </div>
+
+        
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../Assets/images/Product Page/soap-bar.png" alt="Natural Dish Soap Bar">
+                    </div>
+                    <h4>Natural Dish Soap Bar</h4>
+
+                     <p class="product-desc">Concentrated soap bar that replaces multiple plastic bottles of dish liquid.</p>
+
+                    <div class="price-row">
+                         <span class="old-price">Rs.1,300</span>
+                        <span class="new-price">Rs.999</span>
+                    </div>
+                    <button class="btn btn-primary" onclick="addToCart('Natural Dish Soap Bar')">Add to Cart</button>
+                </div>
+
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../Assets/images/Product Page/produce-bags.png" alt="Reusable Produce Bags (Set)">
+                    </div>
+                    <h4>Reusable Produce Bags (Set)</h4>
+
+                     <p class="product-desc">Lightweight washable bags for fruits/vegetables to avoid plastic bags.</p>
+
+                    <div class="price-row">
+                         <span class="old-price">Rs.1750</span>
+                        <span class="new-price">Rs.1400</span>
+                    </div>
+                    <button class="btn btn-primary" onclick="addToCart('Reusable Produce Bags Sets')">Add to Cart</button>
+                </div>
+            </div>
+
+            <h3 id="Sustainable-Fashion">Sustainable Fashion</h3>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../Assets/images/Product Page/tote-bag.png" alt="Organic cotton tote bag flat lay">
+                    </div>
+                    <h4>Organic Cotton Tote Bag</h4>
+
+                     <p class="product-desc">Durable everyday tote for shopping, books, and commuting.</p>
+
+                    <div class="price-row">
+                         <span class="old-price">Rs.1,450</span>
+                        <span class="new-price">Rs.1,150</span>
+                    </div>
+                    <button class="btn btn-primary" onclick="addToCart('Organic Cotton Tote Bag')">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../Assets/images/Product Page/makeup-pads.png" alt="Reusable Makeup Pads (Set)">
+                    </div>
+                    <h4>Reusable Makeup Pads (Set)</h4>
+
+                     <p class="product-desc">Soft washable pads to replace single-use cotton rounds.</p>
+
+                    <div class="price-row">
+                         <span class="old-price">Rs.1,590</span>
+                        <span class="new-price">Rs.1,300</span>
+                    </div>
+                    <button class="btn btn-primary" onclick="addToCart('Reusable Makeup Pads (Set)')">Add to Cart</button>
+                </div>
+
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../Assets/images/Product Page/laundry-bag.png" alt="Eco Laundry Bag">
+                    </div>
+                    <h4>Eco Laundry Bag</h4>
+
+                     <p class="product-desc">Keeps delicates safe and supports low-waste laundry routines.</p>
+
+                    <div class="price-row">
+                         <span class="old-price">Rs.1,150</span>
+                        <span class="new-price">Rs.850</span>
+                    </div>
+                    <button class="btn btn-primary" onclick="addToCart('Eco Laundry Bag')">Add to Cart</button>
+                </div>
+            </div>
+
+                
+
+        <h3 id="Green-Tech">Green Tech</h3>
+            <div class="product-grid">
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../Assets/images/Product Page/smart-plug.png" alt="Smart Plug (Energy Saver)">
+                    </div>
+                    <h4>Smart Plug (Energy Saver)</h4>
+
+                     <p class="product-desc">Controls appliances and helps reduce standby power use.</p>
+
+                    <div class="price-row">
+                         <span class="old-price">Rs.3,180</span>
+                        <span class="new-price">Rs.2600</span>
+                    </div>
+                    <button class="btn btn-primary" onclick="addToCart('Smart Plug (Energy Saver)')">Add to Cart</button>
+                </div>
+
+        
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../Assets/images/Product Page/led-bulb.png" alt="LED Bulb Pack (Low Energy)">
+                    </div>
+                    <h4>LED Bulb Pack (Low Energy)</h4>
+
+                     <p class="product-desc">Efficient lighting option designed to use less electricity.</p>
+
+                    <div class="price-row">
+                         <span class="old-price">Rs.2,024</span>
+                        <span class="new-price">Rs.1,735</span>
+                    </div>
+                    <button class="btn btn-primary" onclick="addToCart('LED Bulb Pack (Low Energy)')">Add to Cart</button>
+                </div>
+
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../Assets/images/Product Page/phone-case.png" alt="Recycled Material Phone Case">
+                    </div>
+                    <h4>Recycled Material Phone Case</h4>
+
+                     <p class="product-desc">Protective case made using recycled materials to reduce virgin plastic use.</p>
+
+                    <div class="price-row">
+                         <span class="old-price">Rs.2,314</span>
+                        <span class="new-price">Rs.1880</span>
+                    </div>
+                    <button class="btn btn-primary" onclick="addToCart('Recycled Material Phone Case')">Add to Cart</button>
+                </div>
+            </div>
+    </section>
+    </main>
+
+
+
+<!-- Footer -->
+ <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3 class="footer-title">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="research.html">Research</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-brand">
+        <div class="brand-row">
+          <img src="../Assets/images//Logo/logo.png" alt="logo" class="brand-logo" />
+        </div>
+        <p class="brand-text">Leading the way in sustainable lifestyle choices since 2024.</p>
+      </div>
+
+      <div class="footer-col">
+        <div class="social-links">
+
+        <h3 class="footer-title">Contact</h3>
+        <ul class="footer-links">
+          <li><a href="mailto:info@ecomart.com">info@ecomart.com</a></li>
+          <li><a href="tel:+97714234837">+977-1-4234837</a></li>
+          <li>Kathmandu, Nepal</li>
+        </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <small>© 2026 EcoMart Group Project. Built for University Coursework.</small>
+    </div>
+  </div>
+</footer>
+<script src="../js/cart.js"></script>
+
+</body>
+</html>
